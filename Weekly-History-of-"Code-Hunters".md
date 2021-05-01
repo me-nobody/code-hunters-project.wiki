@@ -5,3 +5,5 @@
 * On our further meetings we are only trying to get command on those things what we need to read, learn and catch before start coding for our ML model.
 > For example, Anubrata has given a very nice presentation on anomalies and outliers, he gave us a book on anomaly detection algorithm
 > Arun has sent us two pdf related to "Fundamental Analysis" and "Technical Analysis", and one another book for "Algorithmic Trading" by "Yves Hilpisch".(I will soon provide drive links for both the pdfs)
+> On a further meeting when we got few new members added to our group, We just repeated everything to them and Anushree gave us a nice and brief explanation of her first web scraping project.
+* And on our very last meeting we had practiced on some git bash commands and anaconda commands, as it was our lecture 1.4 Local Development with Python, Conda and Git
