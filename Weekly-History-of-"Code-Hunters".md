@@ -1,0 +1,7 @@
+# Here you will see our weekly progress:
+## Here it's journey since our first meeting
+* On our very first meeting we discussed on what is the purpose of creating groups for the entire **jovian bootcamp**, and we decided to work on a group project.
+* On our second weekly meeting on of our group member **Arun Shankar Shetty**, (He has currently skipped the program, but he is still our project guide) has suggested us to work on a ML algorithm for the stock market scams, he gave a very nice presentation on what we should observe from the market trends and what we should care about our algorithm plan.
+* On our further meetings we are only trying to get command on those things what we need to read, learn and catch before start coding for our ML model.
+> For example, Anubrata has given a very nice presentation on anomalies and outliers, he gave us a book on anomaly detection algorithm
+> Arun has sent us two pdf related to "Fundamental Analysis" and "Technical Analysis", and one another book for "Algorithmic Trading" by "Yves Hilpisch".(I will soon provide drive links for both the pdfs)
