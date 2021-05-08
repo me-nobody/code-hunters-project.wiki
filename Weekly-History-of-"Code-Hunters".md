@@ -6,4 +6,5 @@
 > For example, Anubrata has given a very nice presentation on anomalies and outliers, he gave us a book on anomaly detection algorithm
 > Arun has sent us two pdf related to "Fundamental Analysis" and "Technical Analysis", and one another book for "Algorithmic Trading" by "Yves Hilpisch".(I will soon provide drive links for both the pdfs)
 > On a further meeting when we got few new members added to our group, We just repeated everything to them and Anushree gave us a nice and brief explanation of her first web scraping project.
-* And on our very last meeting we had practiced on some git bash commands and anaconda commands, as it was our lecture 1.4 Local Development with Python, Conda and Git
+* Meeting on 30th April, 2021: We had practiced on some git bash commands and anaconda commands, as it was our lecture 1.4 Local Development with Python, Conda and Git
+* Meeting on 7th May, 2021: A very nice walkthrough on git bash commands on cloning of a git repository, commits, pushes to the remote repository and pull requests to the main branch. we have learned how to get merge files and merge branches to the main branch and how to get start working on git bash locally in your computer.
