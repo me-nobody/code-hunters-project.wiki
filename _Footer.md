@@ -1,3 +1,6 @@
+# Common file for practise
+* we practised for 3 weeks on individual files and today we created a common file for practise. @Anushree has written a great help file and @Ankit has been maintaining our wiki. @siddhant is our Overlord
+
 # Anomaly versus Outliers(Noise)
 * The separation between anomalies and the noise is not pure
 * Anomalies typically have a much higher outlies score then noise.
